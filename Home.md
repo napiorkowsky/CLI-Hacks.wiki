@@ -1,4 +1,4 @@
-Welcome to the CLI-Hacks wiki!
+
 
 # Windowc-CLI-Hacks
 
@@ -15,4 +15,8 @@ turn off Windows Defender firewall ``` netsh advfirewall set allprofiles state o
 trace route ``` tracert google.com```
 
 restart to BIOS ``` shutdown /r /fw /f /t 0 ```
+
+# Linux-CLI-Hacks
+weather for today ``` curl -s http://wttr.in/Gartz?format=1```
+
 
